@@ -7,22 +7,22 @@ subtitle:
 # 2026
 
 - W. Hu
-    *'Exploiting compression techniques for efficient edge AI'*, Ph.D. Thesis, University of Glasgow. [[Thesis](https://theses.gla.ac.uk/85864/)]
+    *'Exploiting compression techniques for efficient edge AI'*, Ph.D. Thesis, University of Glasgow. [[Thesis]](https://theses.gla.ac.uk/85864/)
 
 - H. Dymarkowski, X. Fu, R. Saha, J. Haris, J. Cano
      *'FlexViT: A Flexible FPGA-based Accelerator for Edge Vision Transformers'*, to appear in 36th International Conference on Field-Programmable Logic and Applications (**FPL**), Ghent, Belgium, September 2026.
 
 - W. Hu, J. Haris, P. Henderson, J. Cano
-     *'eDQA: Efficient Deep Quantization of DNN Activations on Edge Devices'*, Transactions on Machine Learning Research (**TMLR**), June 2026. [[Paper](https://openreview.net/forum?id=SEIBCdgE5W)]
+     *'eDQA: Efficient Deep Quantization of DNN Activations on Edge Devices'*, Transactions on Machine Learning Research (**TMLR**), June 2026. [[Paper]](https://openreview.net/forum?id=SEIBCdgE5W)
 
 - R. Saha, J. Haris, N. Bohm Agostini, D. Kaeli, J. Cano
-    *'PoTAcc: A Pipeline for End-to-End Acceleration of Power-of-Two Quantized DNNs'*, IEEE Transactions on Circuits and Systems for Articicial Intelligence (**TCASAI**), April 2026. [[Paper](https://ieeexplore.ieee.org/document/11509649)]
+    *'PoTAcc: A Pipeline for End-to-End Acceleration of Power-of-Two Quantized DNNs'*, IEEE Transactions on Circuits and Systems for Artificial Intelligence (**TCASAI**), April 2026. [[Paper]](https://ieeexplore.ieee.org/document/11509649)
 
 - J. Haris, R. Saha, J. Cano
      '*Hardware Profiling for SECDA on Edge Platforms*', to appear in 5th Workshop on Open-Source Computer Architecture Research (**OSCAR**), co-located with **ISCA**, Raleigh, USA, June 2026.
 
 - V. Sharma, X. Fu, J. Haris, J. Cano
-     '*Towards Autonomous Accelerator Design: FPGA Accelerator Generation with SECDA*', Workshop for ML on Computer Architecture and Systems (**MLArchSys**), co-located with **ISCA**, Raleigh, USA, June 2026. [[Paper](https://arxiv.org/abs/2606.11117)]
+     '*Towards Autonomous Accelerator Design: FPGA Accelerator Generation with SECDA*', Workshop for ML on Computer Architecture and Systems (**MLArchSys**), co-located with **ISCA**, Raleigh, USA, June 2026. [[Paper]](https://arxiv.org/abs/2606.11117)
 
 -  L. D'Agata, C. Agulló-Domingo, O. Vera-López, K. Shivdikar, A. W. B. Yudha, F. Yaman, D. Kaeli, J. L. Abellán, I. Colbert, J. Cano 
     *'GPU Acceleration of Sparse Fully Homomorphic Encrypted DNNs'*, 6th Workshop on Machine Learning and Systems (**EuroMLSys**) co-located with **EuroSys** '26, Edinburgh, United Kingdom, April 2026. [[Paper]](https://arxiv.org/abs/2604.11659)
@@ -39,7 +39,7 @@ subtitle:
 # 2025
 
 - J. Haris
-    *'Hardware-software co-design of FPGA-based neural network accelerators for edge inference'*, Ph.D. Thesis, University of Glasgow. [[Thesis](https://theses.gla.ac.uk/85185/)]
+    *'Hardware-software co-design of FPGA-based neural network accelerators for edge inference'*, Ph.D. Thesis, University of Glasgow. [[Thesis]](https://theses.gla.ac.uk/85185/)
 
 -  A. Navarro, J. Cano, J. L. Abellán, M. Acacio
     *'QuFi: Adaptive Tiled Gustavson Output Reuse for Edge Sparse DNN Accelerators'*, 43rd IEEE International Conference on Computer Design (**ICCD**), Dallas, USA, November 2025.
@@ -102,7 +102,7 @@ subtitle:
 # 2023
 
 - P. Gibson
-    *'Compiler-centric Across-stack Deep Learning Acceleration'*, Ph.D. Thesis, University of Glasgow. [[Thesis](https://theses.gla.ac.uk/83959/)]
+    *'Compiler-centric Across-stack Deep Learning Acceleration'*, Ph.D. Thesis, University of Glasgow. [[Thesis]](https://theses.gla.ac.uk/83959/)
 
 - N. Louloudakis, P. Gibson, J. Cano, and A. Rajan
     *'DeltaNN: Assessing the Impact of Computational Environment Parameters on the Performance of Image Recognition Models'*, to appear in IEEE International Conference on Software Maintenance and Evolution (**ICSME**), Track, Bogtá, Colombia, October 2023. [[Paper]](https://ieeexplore.ieee.org/abstract/document/10336258) [[arXiv]](https://arxiv.org/abs/2306.06208)

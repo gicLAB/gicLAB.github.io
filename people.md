@@ -23,7 +23,7 @@ Topic: "Designing and Generating Efficient FPGA-Based Accelerators for Deep Neur
 ### PhD Students
 
 **[Rappy Saha](https://rappysaha.github.io/)** <br>  <img src="/assets/img/people/rappy.jpg" width="100px" style="float: left; margin-right: 20px;">
-Topic: "'Efficient ML model implementation in FPGAs"
+Topic: "Efficient ML model implementation in FPGAs"
 <br><br>
 <br><br>
 

@@ -9,8 +9,23 @@ subtitle:
 - W. Hu
     *'Exploiting compression techniques for efficient edge AI'*, Ph.D. Thesis, University of Glasgow. [[Thesis]](https://theses.gla.ac.uk/85864/)
 
+- V. Sharma, X. Fu, J. Haris, J. Cano
+     *'Automating FPGA Accelerator Design using Large Language Models'*, UK AI Research Symposium (**UKAIRS**), Edinburgh, UK, November 2026. [[Paper]](https://www.dcs.gla.ac.uk/~josecr/pub/2026_ukairs.pdf)
+
+- J. Haris, R. Saha, W. Hu, J. Cano
+     *'SECDA-LLM: Designing Efficient FPGA-based Accelerators for LLM inference on Edge Devices'*, to appear in ACM Transactions on Reconfigurable Technology and Systems (**TRETS**), October 2026.
+
+- R. Saha, N. Amirafshar, J. Haris, N. Taherinejad, J. Cano
+     *'FAME: An FPGA-Based Platform for Approximate Multipliers Evaluation with Pattern-Guided DNN Retraining'*, 38th IEEE International Symposium on Computer Architecture and High Performance Computing (**SBAC-PAD**), Madrid, Spain, October 2026. [[Paper]](https://arxiv.org/abs/2609.17730) **Best Paper Award Nominee**
+
 - H. Dymarkowski, X. Fu, R. Saha, J. Haris, J. Cano
-     *'FlexViT: A Flexible FPGA-based Accelerator for Edge Vision Transformers'*, to appear in 36th International Conference on Field-Programmable Logic and Applications (**FPL**), Ghent, Belgium, September 2026.
+     *'FlexViT: A Flexible FPGA-based Accelerator for Edge Vision Transformers'*, 36th International Conference on Field-Programmable Logic and Applications (**FPL**), Ghent, Belgium, September 2026. [[Paper]](https://arxiv.org/abs/2606.31938)
+
+- V. Sharma, X. Fu, J. Haris, J. Cano
+     *'Automating FPGA Accelerator Design using Large Language Models'*, 22nd International Summer School on Advanced Computer Architecture and Compilation for High-Performance and Embedded Systems (**ACACES**), Fiuggi, Italy, July 2026. [[Paper]](https://www.dcs.gla.ac.uk/~josecr/pub/2026_acaces.pdf)
+
+- V. Sharma, D. Pau, J. Cano
+     *'Device-Aware Distillation of Small Language Models for Efficient Edge Intelligence'*, Eighth UK Mobile, Wearable and Ubiquitous Systems Research Symposium (**MobiUK**), Cambridge, UK, June 2026. [[Paper]](https://www.dcs.gla.ac.uk/~josecr/pub/2026_MobiUK.pdf)
 
 - W. Hu, J. Haris, P. Henderson, J. Cano
      *'eDQA: Efficient Deep Quantization of DNN Activations on Edge Devices'*, Transactions on Machine Learning Research (**TMLR**), June 2026. [[Paper]](https://openreview.net/forum?id=SEIBCdgE5W)
@@ -19,7 +34,7 @@ subtitle:
     *'PoTAcc: A Pipeline for End-to-End Acceleration of Power-of-Two Quantized DNNs'*, IEEE Transactions on Circuits and Systems for Artificial Intelligence (**TCASAI**), April 2026. [[Paper]](https://ieeexplore.ieee.org/document/11509649)
 
 - J. Haris, R. Saha, J. Cano
-     '*Hardware Profiling for SECDA on Edge Platforms*', to appear in 5th Workshop on Open-Source Computer Architecture Research (**OSCAR**), co-located with **ISCA**, Raleigh, USA, June 2026.
+     '*Hardware Profiling for SECDA on Edge Platforms*', 5th Workshop on Open-Source Computer Architecture Research (**OSCAR**), co-located with **ISCA**, Raleigh, USA, June 2026. [[Paper]](https://www.dcs.gla.ac.uk/~josecr/pub/2026_oscar-isca.pdf)
 
 - V. Sharma, X. Fu, J. Haris, J. Cano
      '*Towards Autonomous Accelerator Design: FPGA Accelerator Generation with SECDA*', Workshop for ML on Computer Architecture and Systems (**MLArchSys**), co-located with **ISCA**, Raleigh, USA, June 2026. [[Paper]](https://arxiv.org/abs/2606.11117)
@@ -28,13 +43,13 @@ subtitle:
     *'GPU Acceleration of Sparse Fully Homomorphic Encrypted DNNs'*, 6th Workshop on Machine Learning and Systems (**EuroMLSys**) co-located with **EuroSys** '26, Edinburgh, United Kingdom, April 2026. [[Paper]](https://arxiv.org/abs/2604.11659)
 
 -  V. Sharma, X. Fu, J. Haris, J. Cano
-    *'LLM-Driven Design Space Exploration of FPGA-based Accelerators'*, Workshop on Intelligent System Design (**InSyDe**), co-located with  **EuroSys** '26, Edinburgh, United Kingdom, April 2026.
+    *'LLM-Driven Design Space Exploration of FPGA-based Accelerators'*, Workshop on Intelligent System Design (**InSyDe**), co-located with  **EuroSys** '26, Edinburgh, United Kingdom, April 2026. [[Paper]](https://arxiv.org/abs/2605.05920)
 
 -  A. Pagani, J. Cano, H.-G. Stratigopoulos et al.
     *'Multi-Partner Project: dAIEDGE - A Network of Excellence for Distributed, Trustworthy, Efficient and Scalable AI at the Edge'*, 2026 Design, Automation & Test in Europe Conference & Exhibition (**DATE**), Verona, Italy, April 2026. [[Paper]](https://hal.science/hal-05464162/)
 
 -  E. Cohavi, N. Bohm Agostini, J. Haris, A. Tumeo, D. Kaeli, J. Cano
-    *'Defeat the Heap: Zero-Copy Data Movement in AXI4MLIR'*, 7th Compilers for Machine Learning Workshop (**C4ML**) co-located with **CGO**, Sydney, Australia, Jan-Feb 2026
+    *'Defeat the Heap: Zero-Copy Data Movement in AXI4MLIR'*, 7th Compilers for Machine Learning Workshop (**C4ML**) co-located with **CGO**, Sydney, Australia, Jan-Feb 2026. [[Paper]](https://arxiv.org/abs/2606.11158)
 
 # 2025
 

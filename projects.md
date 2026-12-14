@@ -29,6 +29,6 @@ Our group collaborates with researchers from a variety of companies and agencies
  - STMicroelectronics
  - AMD
 
-If you're interested in collaborating on research there are opportunities for industrial PhDs, visiting researchers, and others.  Please [contact us](../contact) to discuss details.
+If you're interested in collaborating on research there are opportunities for industrial PhDs, visiting researchers, and others.  Please contact us to discuss details.
 
 

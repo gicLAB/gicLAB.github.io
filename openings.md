@@ -7,12 +7,12 @@ subtitle:
 ### <span style="color:red">New:</span> Multiple Openings
 There are openings for PhD students, and PostDocs.
 
-Please [email us](../contact) for details on how to apply.
+Please email us for details on how to apply.
  
 
 ### Prospective PhD students
 We are looking for motivated and talented students who are interested in the intersection of machine learning and systems. 
- - If you are not currently at Glasgow, you will need to apply through the [application process](https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospectivestudents/). You may contact us (see contact page) before submitting your application. 
+ - If you are not currently at Glasgow, you will need to apply through the [application process](https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospectivestudents/). You may contact us before submitting your application. 
  - If you are a UoG MSc or undergraduate student, please reach out and contact us to discuss opportunities.
  
 **Note:** There are CSC scholarships and School [studentships available](https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospectivestudents/studentshipinformation/), the deadlines for those are the end of January/July.
